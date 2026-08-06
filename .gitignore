@@ -1,0 +1,6 @@
+.DS_Store
+
+reactapp/node_modules/
+reactapp/dist/
+
+springapp/target/
